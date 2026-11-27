@@ -42,7 +42,7 @@ A stockout here means one product recorded as unavailable on one date, not one s
 2. **Frozen weekday waste:** Review expiry dates and stock rotation, and separate expiry and quality causes from thawing and storage causes.
 3. **A monitored trial:** Run a targeted weekend replenishment trial for high-stockout products, such as Tomato 250 g and Hotdogs 500 g. Track stockout days, unfilled requests and waste cost. Do not use one blanket ordering percentage.
 
-## 🛠️ What I Did
+## What I Did
 
 1. **Looked up categories** with `VLOOKUP` (exact match) for all 3,024 records.
 2. **Built five PivotTables** covering daily sales comparison, weekly frozen waste, frozen-waste shares, tocino receipts and waste, and stockout rate by product and day.
